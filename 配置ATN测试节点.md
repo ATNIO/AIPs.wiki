@@ -3,6 +3,7 @@
 * 生成节点的nodekey
 ```
 bootnode --genkey=nodekey
+或者使用ATN钱包生成一个私钥作为nodekey
 ```
 
 * 配置出块miner的账户keystore
